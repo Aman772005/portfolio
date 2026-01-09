@@ -1,0 +1,180 @@
+html{
+    scroll-behavior: smooth;
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'poppins' , sans-serif;
+    background-color: black;
+    color: lightgray;
+}
+
+.navbar {
+  /* background-color: aqua;   */
+  height: 6vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding:10px 20px;
+}
+
+.logo{
+    margin-left: 120px;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.items{
+    display: flex;
+    margin-right: 120px;
+    font-size: 20px;
+    font-weight: 600;
+    gap: 50px;
+}
+
+a{
+    text-decoration: none;
+    color: inherit;
+    padding: 0 10px 0 10px;
+}
+
+#Aboutme{
+    height:500px;
+    margin-top: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    /* background-color: rgb(203, 45, 45); */
+}
+
+.intro{
+    height: 100%;
+    width: 65%;
+    /* background-color: rgb(112, 112, 210); */
+}
+
+.intro h1{
+    margin: 100px 0 0 100px;
+    font-size: 50px;
+    padding: 0 0 20px 20px ;
+}
+
+.intro p{
+    margin: 50px 0 0 50px;
+    padding: 20px;
+    font-size: 20px;
+    font-weight: 400;
+}
+
+.pic{
+    height: 100%;
+    width: 35%;
+    /* background-color: rgb(99, 213, 107); */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pic img{
+    height:450px;
+    width: 450px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 100%;
+}
+
+#Skills{
+    margin-top: 300px;
+    height: 300px;
+}
+
+#Skills h1{
+    font-size: 60px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.skillsname{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    gap: 100px;
+    margin: 0 20px 0 10px;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;   
+    height: 50%;
+    gap: 30px;
+}
+
+.logo img{
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+
+#projects{
+    width: 100%;
+    margin: 100px 0 0 0;
+}
+
+#projects h1{
+    font-size: 60px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.info{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 100px 0 0 20px;
+    padding: 0 30px 30px 30px;
+    height: 50%;
+}
+
+.photo{
+    width: 50%;
+}
+
+.photo img{
+    height: 300px;
+    width: 300px;
+    object-fit: contain;
+    margin:30px;
+    border: 2px solid rgb(97, 46, 46);
+    border-radius: 10px;
+}
+
+.details{
+    padding: 0 20px 0 20px;
+    width: 70%;
+}
+
+.details h3{
+    font-size: 30px; 
+    font-weight: 500;
+}
+
+
+.details h4{
+    font-size: 25px; 
+    font-weight: 400;
+    margin-top: 10px;
+}
+
+
+.details h5{
+    font-size: 20px; 
+    font-weight: 400;
+    margin-top: 10px;
+}
